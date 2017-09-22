@@ -1,4 +1,4 @@
-Welcome to the switchManager wiki!
+--Welcome to the switchManager wiki!
 
 I have add some relay in AC power. Now, I want to control it with a VoCore v2.
 
@@ -9,3 +9,4 @@ Appliction but :
 - VoCore need to manage with timer each relay
 - voCore need to manage many AC Power (manageble)
 
+I am the creator and I try to developpe this tools.
